@@ -1,0 +1,8 @@
+{
+  "name": "suhrojon-oilavi-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Suhrojon Oilavi website with Telegram order notifications",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
